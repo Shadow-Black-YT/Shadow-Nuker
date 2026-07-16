@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyInstaller / Build Artifacts
+build/
+dist/
+*.spec
+
+# System Files
+.DS_Store
+Thumbs.db
