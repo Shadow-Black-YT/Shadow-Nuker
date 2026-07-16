@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nysticshadow/shadow-nuker/releases"><img src="https://img.shields.io/github/v/release/nysticshadow/shadow-nuker?color=8b5cf6&label=Portable%20Release&style=for-the-badge" alt="Release"></a>
-  <img src="https://img.shields.io/github/license/nysticshadow/shadow-nuker?color=ec4899&style=for-the-badge" alt="License">
-  <img src="https://img.shields.io/github/stars/nysticshadow/shadow-nuker?color=00f0ff&style=for-the-badge" alt="Stars">
-  <img src="https://img.shields.io/github/forks/nysticshadow/shadow-nuker?color=34d399&style=for-the-badge" alt="Forks">
+  <a href="https://github.com/Shadow-Black-YT/Shadow-Nuker/releases"><img src="https://img.shields.io/github/v/release/Shadow-Black-YT/Shadow-Nuker?color=8b5cf6&label=Portable%20Release&style=for-the-badge" alt="Release"></a>
+  <img src="https://img.shields.io/github/license/Shadow-Black-YT/Shadow-Nuker?color=ec4899&style=for-the-badge" alt="License">
+  <img src="https://img.shields.io/github/stars/Shadow-Black-YT/Shadow-Nuker?color=00f0ff&style=for-the-badge" alt="Stars">
+  <img src="https://img.shields.io/github/forks/Shadow-Black-YT/Shadow-Nuker?color=34d399&style=for-the-badge" alt="Forks">
 </p>
 
 ---
@@ -70,7 +70,7 @@
 
 ### Option 1: Portable Executable (Recommended)
 No installation required!
-1. Go to the [Releases](https://github.com/nysticshadow/shadow-nuker/releases) page.
+1. Go to the [Releases](https://github.com/Shadow-Black-YT/Shadow-Nuker/releases) page.
 2. Download the latest `ShadowNuker.exe`.
 3. Launch the `.exe` file on your Windows machine and paste your Discord bot token to start.
 
@@ -78,7 +78,7 @@ No installation required!
 If you prefer running it using Python directly:
 1. Clone this repository:
    ```bash
-   git clone https://github.com/nysticshadow/shadow-nuker.git
+   git clone https://github.com/Shadow-Black-YT/Shadow-Nuker.git
    cd shadow-nuker
    ```
 2. Install the required dependencies:
